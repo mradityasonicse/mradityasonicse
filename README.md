@@ -1,80 +1,89 @@
 <div align="center">
+  <img src="hero-creation.gif?v=1" width="100%" alt="Creation of Adam — Stippled Monochrome Animated Banner" />
+</div>
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=4">
-    <img src="banner.svg?v=4" width="100%" alt="Aditya Soni — AI Systems, Cybersecurity, Python and TypeScript Engineer">
-  </picture>
+<div align="center">
 
-  <br><br>
+<h1>Hi 👋, I'm Aditya Soni</h1>
 
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="lanyard.svg?v=5">
-      <source media="(prefers-color-scheme: light)" srcset="lanyard-light.svg?v=5">
-      <img src="lanyard.svg?v=5" width="40%" alt="Aditya Soni Developer Pass">
-    </picture>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="stack.svg?v=2">
-      <source media="(prefers-color-scheme: light)" srcset="stack-light.svg?v=2">
-      <img src="stack.svg?v=2" width="58%" alt="Aditya Soni Engineering Stack Orbit and Focus">
-    </picture>
-  </p>
+<h3>AI Systems &amp; Full-Stack Engineer</h3>
 
-  <br>
+<a href="https://github.com/mradityasonicse">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=E6EDF3&center=true&vCenter=true&width=520&lines=Just+Code.;Building+Agentic+AI+%26+AppSec+Systems.;Python+%E2%80%A2+TypeScript+%E2%80%A2+Docker" alt="Typing SVG" />
+</a>
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="metrics.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="metrics-light.svg?v=4">
-    <img src="metrics.svg?v=4" width="100%" alt="Verified GitHub Telemetry and Byte-Weighted Language Breakdown">
-  </picture>
+<p>Building reliable AI engineering frameworks, AppSec tools, and scalable full-stack systems.</p>
 
 </div>
 
-<p align="center"><img src="divider.svg?v=2" width="100%" alt="" /></p>
+---
 
-### Selected Engineering Work
+<h2 align="center">🚀 About Me</h2>
 
-| Repository | Problem Solved &amp; Architecture | Verified Stack | Source |
-| :--- | :--- | :--- | :---: |
-| [**slopguard**](https://github.com/mradityasonicse/slopguard) | **SlopGuard** — Pre-install supply-chain gate stopping slopsquatting, typosquatting, and malicious `setup.py`/`postinstall` hooks via CLI, MCP server, and FastAPI/React console. | `Python 3.12` `React` `FastAPI` `MCP` | [**Inspect →**](https://github.com/mradityasonicse/slopguard) |
-| [**prodforge**](https://github.com/mradityasonicse/prodforge) | **ProdForge** — Autonomous production AI engineering suite transforming raw ideas and repositories into verified, hardened systems. | `Python` `Docker` `Pytest` | [**Inspect →**](https://github.com/mradityasonicse/prodforge) |
-| [**scamguard-ai**](https://github.com/mradityasonicse/scamguard-ai) | **ScamGuard AI** — Android APK malware-dropper and phishing detection engine with CLI, Docker Compose, and Hinglish rescue PDF export. | `Python` `Docker` `CLI` `PDF` | [**Inspect →**](https://github.com/mradityasonicse/scamguard-ai) |
-| [**CyberShield-AI**](https://github.com/mradityasonicse/CyberShield-AI) | **CyberShield AI** — Gemini 2.5 Flash threat-analysis and `PrivacyGuard` payload-scrubbing assistant in Python 3.12+. | `Python 3.12` `Gemini API` `Docker` | [**Inspect →**](https://github.com/mradityasonicse/CyberShield-AI) |
-| [**scholarforge-ai**](https://github.com/mradityasonicse/scholarforge-ai) | **ScholarForge AI** — Automated technical report generator extracting codebase structure into formatted PDF/DOCX and UML/DFD specs. | `Python` `Docker` `Automation` | [**Inspect →**](https://github.com/mradityasonicse/scholarforge-ai) |
-| [**adshield-chrome-extension**](https://github.com/mradityasonicse/adshield-chrome-extension) | **AdShield Pro** — Chrome Manifest V3 extension combining `DeclarativeNetRequest` network rules with cosmetic DOM filtering. | `JavaScript` `Chrome MV3` `CSS` | [**Inspect →**](https://github.com/mradityasonicse/adshield-chrome-extension) |
-| [**replan-ai**](https://github.com/mradityasonicse/replan-ai) | **ChronoFlow** — Resilient TypeScript academic week and dynamic schedule-recovery planner built with React and Vite. | `TypeScript` `React` `Vite` `Bun` | [**Inspect →**](https://github.com/mradityasonicse/replan-ai) |
-| [**AWS-SCD**](https://github.com/mradityasonicse/AWS-SCD) | **AWS Student Community Day** — Official Central India (RISU Edition) conference web application. | `TypeScript` `React` `Vite` | [**Inspect →**](https://github.com/mradityasonicse/AWS-SCD) |
-| [**Retail-Customer-Analyzer**](https://github.com/mradityasonicse/Retail-Customer-Analyzer) | **Retail Customer Analyzer** — Customer segmentation and behavioral spending analytics pipeline with visual reporting. | `Python` `Pandas` `Analytics` | [**Inspect →**](https://github.com/mradityasonicse/Retail-Customer-Analyzer) |
+<img align="right" width="215" src="about-astronaut.gif?v=1" alt="Floating Pixel Astronaut" />
 
-<p align="center"><img src="divider.svg?v=2" width="100%" alt="" /></p>
+**Aditya Soni** here — a Computer Science &amp; Engineering student at **Rungta International Skills University** (Bhilai, India) focused on AI developer tooling, AppSec, and backend architecture.
 
-### Tooling &amp; Background
+I enjoy building agentic engineering systems, supply-chain &amp; malware defense engines, and production-ready TypeScript/Python web platforms.
 
-- **Education:** B.Tech in Computer Science &amp; Engineering, **Rungta International Skills University** (Bhilai, CG · 2026–2030)
-- **Verified Toolchain:** `Python 3.12` · `TypeScript` · `React` · `Vite` · `Bun` · `Docker` · `Chrome MV3` · `Pandas` · `Gemini API` · `Linux`
-- **Repositories:** [**Browse all 34 public repositories →**](https://github.com/mradityasonicse?tab=repositories)
+Currently, I'm sharpening **FastAPI, PostgreSQL, Docker, Redis, Next.js, and LangGraph** while solving **Data Structures &amp; Algorithms** and shipping open-source security &amp; developer tools.
 
-<p align="center"><img src="divider.svg?v=2" width="100%" alt="" /></p>
+My goal is simple: write clean code, verify everything in sandboxes, and build software systems that last.
 
-### Contribution Activity
+<br clear="right" />
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="activity.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="activity-light.svg?v=1">
-    <img src="activity.svg?v=1" alt="Aditya Soni 12-Month Contribution Heatmap" width="100%">
-  </picture>
-</div>
+---
 
-<br>
+<h2 align="center">🤝 Connect</h2>
 
-<div align="center">
-  <a href="mailto:mradityasoni.cse@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="hire-cta.svg?v=2">
-      <source media="(prefers-color-scheme: light)" srcset="hire-cta-light.svg?v=2">
-      <img src="hire-cta.svg?v=2" width="100%" alt="Contact Aditya Soni at mradityasoni.cse@gmail.com">
-    </picture>
+<p align="center">
+  <a href="https://github.com/mradityasonicse" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub" />
   </a>
-</div>
+  &nbsp;&nbsp;
+  <a href="mailto:mradityasoni.cse@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" />
+  </a>
+</p>
+
+---
+
+<h2 align="center">💻 Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nextjs,postgres,redis,docker,git,github,vscode" alt="Core Stack" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=linux,aws,bun,tailwind,html,css,vite,gcp" alt="Platform & Cloud Stack" />
+</p>
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mradityasonicse&theme=dark&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=E6EDF3" alt="Aditya Soni GitHub Streak" />
+</p>
+
+---
+
+<h2 align="center">📈 Activity Graph</h2>
+
+<p align="center">
+  <img src="activity-graph.svg?v=1" width="100%" alt="Aditya Soni Live Contribution Activity Graph" />
+</p>
+
+---
+
+<details>
+  <summary><b>⚡ Featured Engineering Repositories (54 Public Repos)</b></summary>
+  <br />
+
+| Repository | Focus | Stack |
+| :--- | :--- | :--- |
+| [**codepulse-ai**](https://github.com/mradityasonicse/codepulse-ai) | **RepoSage // CodePulse AI** — 6-agent SDLC framework with G1/G2 human gates, AST/decision memory, and `node:vm` RED→GREEN verification. | `TypeScript` `Next.js` `Bun` |
+| [**autoswe-task-factory**](https://github.com/mradityasonicse/autoswe-task-factory) | **AutoSWE Task Factory** — Autonomous SWE-bench Verified coding task factory & control plane. | `Python` `Next.js` `Docker` |
+| [**slopguard**](https://github.com/mradityasonicse/slopguard) | **SlopGuard** — Pre-install supply-chain defense stopping slopsquatting and malicious install hooks. | `Python` `FastAPI` `React` `MCP` |
+| [**prodforge**](https://github.com/mradityasonicse/prodforge) | **ProdForge** — Autonomous production AI engineering suite turning raw codebases into hardened systems. | `Python` `Docker` `Pytest` |
+| [**scamguard-ai**](https://github.com/mradityasonicse/scamguard-ai) | **ScamGuard AI** — Android APK malware-dropper and phishing detection engine with CLI & PDF export. | `Python` `Docker` `CLI` |
+
+</details>
