@@ -118,15 +118,10 @@ def build_svg(days: list[dict], total_contribs: int) -> str:
 
     dots = []
     for i, (x, y, c, dt) in enumerate(pts):
-        r = "4.2" if c > 0 else "2.5"
+        r = "4" if c > 0 else "2.2"
         fill = "#dbeafe" if c > 0 else "#1d4ed8"
-        pulse = (
-            f'<animate attributeName="r" values="3.5;5.5;3.5" dur="2.6s" begin="{(i % 7) * 0.25:.2f}s" repeatCount="indefinite"/>'
-            if c >= max(3, y_max * 0.35)
-            else ""
-        )
         dots.append(
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" stroke="#2563eb" stroke-width="1.5"><title>{dt}: {c} contributions</title>{pulse}</circle>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" stroke="#2563eb" stroke-width="1.5"><title>{dt}: {c} contributions</title></circle>'
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="{USERNAME}'s Contribution Graph ({total_contribs} yearly contributions)">
