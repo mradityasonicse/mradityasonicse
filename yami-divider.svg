@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 22" width="100%" role="presentation">
+  <defs>
+    <linearGradient id="ydiv-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05070B" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#1E3A8A" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#1E3A8A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#05070B" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ydiv-glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="22">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="20" y="10" width="1160" height="2" rx="1" fill="url(#ydiv-grad)" filter="url(#ydiv-glow)"/>
+  <polygon points="600,5 606,11 600,17 594,11" fill="#DBEAFE" filter="url(#ydiv-glow)"/>
+</svg>

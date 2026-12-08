@@ -1,38 +1,32 @@
 <div align="center">
-  <img src="hero-creation.gif?v=1" width="100%" alt="Creation of Adam — Stippled Monochrome Animated Banner" />
+  <img src="yami-hero.svg?v=2" width="100%" alt="Aditya Soni — Yami Sukehiro Cobalt Manga Theme Banner" />
 </div>
 
 <div align="center">
 
-<h1>Hi 👋, I'm Aditya Soni</h1>
-
-<h3>AI Systems &amp; Full-Stack Engineer</h3>
-
 <a href="https://github.com/mradityasonicse">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=E6EDF3&center=true&vCenter=true&width=520&lines=Just+Code.;Building+Agentic+AI+%26+AppSec+Systems.;Python+%E2%80%A2+TypeScript+%E2%80%A2+Docker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=60A5FA&center=true&vCenter=true&width=580&lines=Surpass+Your+Limits.;Dark+Magic+%2F%2F+Agentic+AI+%26+AppSec.;Python+%E2%80%A2+TypeScript+%E2%80%A2+Docker" alt="Typing SVG" />
 </a>
-
-<p>Building reliable AI engineering frameworks, AppSec tools, and scalable full-stack systems.</p>
 
 </div>
 
----
+<img src="yami-divider.svg?v=2" width="100%" alt="" />
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">⚔️ About Me</h2>
 
-<img align="right" width="215" src="about-astronaut.gif?v=1" alt="Floating Pixel Astronaut" />
+<img align="right" width="275" src="yami-dossier.svg?v=2" alt="Dark Magic Grimoire — Aditya Soni Dossier" />
 
 **Aditya Soni** here — a Computer Science &amp; Engineering student at **Rungta International Skills University** (Bhilai, India) focused on AI developer tooling, AppSec, and backend architecture.
 
-I enjoy building agentic engineering systems, supply-chain &amp; malware defense engines, and production-ready TypeScript/Python web platforms.
+I build agentic engineering systems, supply-chain &amp; malware defense engines, and production-ready TypeScript/Python web platforms.
 
-Currently, I'm sharpening **FastAPI, PostgreSQL, Docker, Redis, Next.js, and LangGraph** while solving **Data Structures &amp; Algorithms** and shipping open-source security &amp; developer tools.
+Currently sharpening **FastAPI, PostgreSQL, Docker, Redis, Next.js, and LangGraph** while solving **Data Structures &amp; Algorithms** and shipping open-source security &amp; developer tools.
 
-My goal is simple: write clean code, verify everything in sandboxes, and build software systems that last.
+My rule is simple: **surpass your limits** — write clean code, verify everything in sandboxes, and ship systems that don't break.
 
 <br clear="right" />
 
----
+<img src="yami-divider.svg?v=2" width="100%" alt="" />
 
 <h2 align="center">🤝 Connect</h2>
 
@@ -46,9 +40,9 @@ My goal is simple: write clean code, verify everything in sandboxes, and build s
   </a>
 </p>
 
----
+<img src="yami-divider.svg?v=2" width="100%" alt="" />
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center">💻 Tech Arsenal</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nextjs,postgres,redis,docker,git,github,vscode" alt="Core Stack" />
@@ -56,34 +50,38 @@ My goal is simple: write clean code, verify everything in sandboxes, and build s
   <img src="https://skillicons.dev/icons?i=linux,aws,bun,tailwind,html,css,vite,gcp" alt="Platform & Cloud Stack" />
 </p>
 
----
+<img src="yami-divider.svg?v=2" width="100%" alt="" />
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">📊 Telemetry &amp; Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mradityasonicse&theme=dark&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=E6EDF3" alt="Aditya Soni GitHub Streak" />
+  <img src="yami-metrics.svg?v=2" width="100%" alt="Aditya Soni Verified GitHub Telemetry & Codebase Languages" />
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mradityasonicse&theme=dark&hide_border=false&background=05070B&border=1E3A8A&stroke=1E3A8A&ring=2563EB&fire=60A5FA&currStreakNum=E6EDF7&sideNums=DCE6F7&currStreakLabel=60A5FA&sideLabels=8B9BB4&dates=64748B" alt="Aditya Soni GitHub Streak" />
+</p>
+
+<img src="yami-divider.svg?v=2" width="100%" alt="" />
 
 <h2 align="center">📈 Activity Graph</h2>
 
 <p align="center">
-  <img src="activity-graph.svg?v=1" width="100%" alt="Aditya Soni Live Contribution Activity Graph" />
+  <img src="activity-graph.svg?v=2" width="100%" alt="Aditya Soni Live Contribution Activity Graph" />
 </p>
 
----
+<img src="yami-divider.svg?v=2" width="100%" alt="" />
 
-<details>
-  <summary><b>⚡ Featured Engineering Repositories (54 Public Repos)</b></summary>
+<details open>
+  <summary><b>⚡ Featured Engineering Repositories (31 Public Repos)</b></summary>
   <br />
 
 | Repository | Focus | Stack |
 | :--- | :--- | :--- |
 | [**codepulse-ai**](https://github.com/mradityasonicse/codepulse-ai) | **RepoSage // CodePulse AI** — 6-agent SDLC framework with G1/G2 human gates, AST/decision memory, and `node:vm` RED→GREEN verification. | `TypeScript` `Next.js` `Bun` |
-| [**autoswe-task-factory**](https://github.com/mradityasonicse/autoswe-task-factory) | **AutoSWE Task Factory** — Autonomous SWE-bench Verified coding task factory & control plane. | `Python` `Next.js` `Docker` |
+| [**autoswe-task-factory**](https://github.com/mradityasonicse/autoswe-task-factory) | **AutoSWE Task Factory** — Autonomous SWE-bench Verified coding task factory &amp; control plane. | `Python` `Next.js` `Docker` |
 | [**slopguard**](https://github.com/mradityasonicse/slopguard) | **SlopGuard** — Pre-install supply-chain defense stopping slopsquatting and malicious install hooks. | `Python` `FastAPI` `React` `MCP` |
 | [**prodforge**](https://github.com/mradityasonicse/prodforge) | **ProdForge** — Autonomous production AI engineering suite turning raw codebases into hardened systems. | `Python` `Docker` `Pytest` |
-| [**scamguard-ai**](https://github.com/mradityasonicse/scamguard-ai) | **ScamGuard AI** — Android APK malware-dropper and phishing detection engine with CLI & PDF export. | `Python` `Docker` `CLI` |
+| [**scamguard-ai**](https://github.com/mradityasonicse/scamguard-ai) | **ScamGuard AI** — Android APK malware-dropper and phishing detection engine with CLI &amp; PDF export. | `Python` `Docker` `CLI` |
 
 </details>
