@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="yami-hero.svg?v=2" width="100%" alt="Aditya Soni — Yami Sukehiro Cobalt Manga Theme Banner" />
+  <img src="yami-hero.svg?v=3" width="100%" alt="Aditya Soni — Yami Sukehiro Cobalt Manga Theme Banner" />
 </div>
 
 <div align="center">
